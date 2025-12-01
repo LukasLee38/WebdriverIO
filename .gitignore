@@ -1,7 +1,7 @@
 
 node_modules/
 allure-report/
-allure-result/
+allure-results/
 junit-reports/
 
 #comment

@@ -10,7 +10,7 @@ describe('검색 동작_검색 결과 없음',function(){
         //await $('[class="btn_search"]').click() -> 이거랑 같은게 browser.keys('Enter')
         browser.keys('Enter')
 
-        browser.pause(10000)
+        browser.pause(3000)
 
     })
 })

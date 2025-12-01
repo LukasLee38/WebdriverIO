@@ -1,0 +1,7 @@
+
+node_modules/
+allure-report/
+allure-result/
+junit-reports/
+
+#comment
